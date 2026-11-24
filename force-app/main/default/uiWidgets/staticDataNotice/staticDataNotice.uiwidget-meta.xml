@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<UiWidgetBundle xmlns="http://soap.sforce.com/2006/04/metadata">
+    <masterLabel>Static Data Handling Notice</masterLabel>
+    <description>Shows the data-handling notice read directly from the DataNotice_* Custom Labels. Uses no tool output, so one widget can be attached to any MCP tool.</description>
+    <widgetType>JSON</widgetType>
+</UiWidgetBundle>

@@ -1,0 +1,17 @@
+{
+  "title": "Static Data Handling Notice",
+  "description": "Displays the data-handling notice from Custom Labels. The layout binds no attributes, so it can render next to any tool output.",
+  "type": "object",
+  "properties": {
+    "attributes": {
+      "lightning:type": "lightning__objectType",
+      "properties": {
+        "noticeContext": {
+          "title": "Notice Context",
+          "description": "Optional and unused by the layout. The schema needs at least one attribute; the notice text comes from Custom Labels.",
+          "lightning:type": "lightning__textType"
+        }
+      }
+    }
+  }
+}

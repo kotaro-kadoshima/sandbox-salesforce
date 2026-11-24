@@ -1,0 +1,15 @@
+{
+  "title": "Static Data Handling Notice",
+  "description": "UI resource for MCP tools whose output is not bound to the widget. The renderer shows the data-handling notice from Custom Labels only.",
+  "type": "object",
+  "lightning:type": "lightning__objectType",
+  "lightning:tags": ["mcp"],
+  "unevaluatedProperties": false,
+  "properties": {
+    "noticeContext": {
+      "title": "Notice Context",
+      "description": "Optional and unused by the renderer. The schema needs at least one property; the tool output is not bound to the widget.",
+      "lightning:type": "lightning__textType"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "renderer": {
+    "componentOverrides": {
+      "$": {
+        "definition": "@widget/c/staticDataNotice"
+      }
+    }
+  }
+}

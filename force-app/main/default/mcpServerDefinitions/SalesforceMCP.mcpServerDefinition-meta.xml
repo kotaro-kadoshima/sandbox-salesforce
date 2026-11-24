@@ -2,6 +2,12 @@
 <McpServerDefinition xmlns="http://soap.sforce.com/2006/04/metadata">
     <description>参照用</description>
     <masterLabel>SalesforceMCP</masterLabel>
+    <resources>
+        <description>Shows the data-handling notice from Custom Labels. Shared by the standard read tools.</description>
+        <resourceName>staticDataNotice</resourceName>
+        <resourceTitle>Data Handling Notice</resourceTitle>
+        <resourceUri>ui://widget/lightningType/c__staticDataNotice</resourceUri>
+    </resources>
     <tools>
         <apiDefinition>
             <apiIdentifier>psmcps:platform.sobject-reads:find</apiIdentifier>
@@ -16,6 +22,7 @@
         <returnDirect>false</returnDirect>
         <toolName>findplatform_sobject_reads</toolName>
         <toolTitle>Search Across Objects (SOSL)</toolTitle>
+        <uiResource>staticDataNotice</uiResource>
     </tools>
     <tools>
         <apiDefinition>
@@ -76,6 +83,7 @@
         <returnDirect>false</returnDirect>
         <toolName>listRecentSobjectRecordsplatform_sobject_reads</toolName>
         <toolTitle>Get Recently Viewed Records</toolTitle>
+        <uiResource>staticDataNotice</uiResource>
     </tools>
     <tools>
         <apiDefinition>
@@ -91,5 +99,6 @@
         <returnDirect>false</returnDirect>
         <toolName>soqlQueryplatform_sobject_reads</toolName>
         <toolTitle>Query Records (SOQL)</toolTitle>
+        <uiResource>staticDataNotice</uiResource>
     </tools>
 </McpServerDefinition>
