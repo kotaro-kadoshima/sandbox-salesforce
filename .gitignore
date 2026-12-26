@@ -46,3 +46,7 @@ $RECYCLE.BIN/
 **/__pycache__/
 **/.venv/
 **/venv/
+
+# 外部クライアントアプリのグローバル OAuth 設定（consumerKey などを含むためソース管理に入れない）
+# https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_extlclntappglobaloauthsettings.htm
+**/extlClntAppGlobalOauthSets/

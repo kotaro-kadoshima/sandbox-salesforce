@@ -12,3 +12,6 @@ package.xml
 **/__tests__/**
 
 node_modules/
+
+# 外部クライアントアプリのグローバル OAuth 設定（consumerKey などを含むため取得・デプロイしない）
+**/extlClntAppGlobalOauthSets/**
